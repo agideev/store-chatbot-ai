@@ -22,13 +22,14 @@ The backend of this project is built with **Node.js, Express.js, and Groq AI**. 
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd backend
+git clone https://github.com/agideev/chatbot-store-ai.git
+cd store-chatbot
 ```
 
 Install dependencies:
 
 ```bash
+cd backend
 npm install
 ```
 

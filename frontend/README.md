@@ -25,13 +25,14 @@ Additional libraries should be documented here if used by the project.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd frontend
+git clone https://github.com/agideev/chatbot-store-ai.git
+cd store-chatbot
 ```
 
 Install dependencies:
 
 ```bash
+cd frontend
 npm install
 ```
 

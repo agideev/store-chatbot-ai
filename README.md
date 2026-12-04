@@ -106,7 +106,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/agideev/chatbot-store.git
+git clone https://github.com/agideev/chatbot-store-ai.git
 cd store-chatbot
 ```
 
