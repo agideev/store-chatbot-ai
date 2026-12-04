@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Seu CSS customizado vem depois */
+:root {
+  --bg-deep: #05060a;
+  /* ... */
+}

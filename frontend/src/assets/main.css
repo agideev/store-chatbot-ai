@@ -1,0 +1,58 @@
+/* ============================================================
+   FONTE — Poppins (Google Fonts)
+   O @import de URL deve vir ANTES de qualquer outra regra.
+============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ============================================================
+   TAILWIND CSS v4
+============================================================ */
+@import "tailwindcss";
+
+/* ============================================================
+   TEMA — registra a fonte para gerar a classe `font-poppins`
+============================================================ */
+@theme {
+  --font-poppins: "Poppins", system-ui, sans-serif;
+}
+
+/* ============================================================
+   BASE — reset e estilos padrão globais
+============================================================ */
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    min-height: 100dvh;
+    font-family: 'Poppins', system-ui, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  a {
+    color: #3b82f6;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
